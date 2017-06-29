@@ -154,6 +154,7 @@ Content-Type: application/json
 ```
 ### 응답 바디
 #### 카테고리 선택 성공
+##### token을 header의 Authorization에 넣어서 통신해야 한다
 ```json
 {
     "message": "login success",
