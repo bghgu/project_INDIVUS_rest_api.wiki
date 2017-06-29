@@ -160,10 +160,16 @@ Content-Type: application/json
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJpYXQiOjE0OTg3MTMxMjIsImV4cCI6MTUwMTMwNTEyMn0.bahoerjlnT8dJXVaqlsGhIgx6hDalLqkuBJee4a2Pto"
 }
  ```
-#### 중복된 카테고리 선택 
+#### 잘못된 비밀번호
 ```json
 {
-    "message": "Signup fail"
+    "message": "wrong password"
+}
+```
+#### 잘못된 비밀번호
+```json
+{
+    "message": "wrong password"
 }
 ```
 ---
