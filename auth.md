@@ -20,7 +20,7 @@ Content-Type: application/json
 ```
 ### 응답 바디
 #### 회원가입 성공 시
-##### token : api 접근을 위해 필요 
+##### id : 카테고리 선택을 위해 필요
 ```json
 {
     "message": "success",
