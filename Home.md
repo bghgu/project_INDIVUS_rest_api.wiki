@@ -2,7 +2,7 @@ Welcome to the INDIVUS_REST_API wiki!
 
 API명세서
 
- - [`/*` - 로그인,토큰발급](login)
+ - [`/*` - 로그인,토큰발급](auth)
  - [`/profile/*` - 내 프로필](profile)
  - [`/post/*` - 포스트](post)
  - [`/follower/*` - 팔로워](follower)
