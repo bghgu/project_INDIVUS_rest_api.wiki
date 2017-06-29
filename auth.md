@@ -49,7 +49,7 @@ GET | /selectCategory | 카테고리 조회
 
 ### 응답 바디
 ##### category_like가 높은 순서대로 출력
-``````json
+```json
 {
     "result": [
         {
@@ -96,7 +96,7 @@ GET | /selectCategory | 카테고리 조회
         }
     ]
 }
- ``````
+ ```
 ## 카테고리 선택
 
 메소드 | 경로 | 짧은 설명
@@ -110,30 +110,21 @@ Content-Type: application/json
 ### 요청 바디
 ```json
 {
-	"email" : "bghgu@naver.com",
-	"password" : "1234",
-	"username" : "ds"
+	"id" : 28,
+	"categories" : [1, 2, 3, 4, 5] 
 }
 ```
 ### 응답 바디
-#### 회원가입 성공 시
-##### id : 카테고리 선택을 위해 필요
+#### 카테고리 선택 성공
 ```json
 {
-    "message": "success",
-    "id": 28
+    "message": "Signup success"
 }
  ```
-#### 중복된 이메일
+#### 중복된 카테고리 선택 
 ```json
 {
-    "message": "email already exists"
-}
-```
-#### 중복된 username
-```json
-{
-    "message": "username already exists"
+    "message": "Signup fail"
 }
 ```
 ---
