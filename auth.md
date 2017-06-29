@@ -1,5 +1,53 @@
 # 회원가입, 카테고리 선택, 로그인(`/`)
 ---
+## 이메일, username 중복확인
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /signup/check | 중복확인
+
+### 요청 헤더
+~~~
+Content-Type: application/json
+~~~
+### 요청 바디
+```json
+{
+	"email" : "bghgu@naver.com"
+}
+```
+### 요청 바디
+```json
+{
+	"username" : "ds"
+}
+```
+### 응답 바디
+#### 이메일 중복확인 성공
+```json
+{
+    "message": "email check success"
+}
+ ```
+#### 중복된 이메일
+```json
+{
+    "message": "email already exists"
+}
+```
+#### username 중복확인 성공
+```json
+{
+    "message": "username check success"
+}
+```
+#### 중복된 username
+```json
+{
+    "message": "username check success"
+}
+```
+---
 ## 회원가입
 
 메소드 | 경로 | 짧은 설명
