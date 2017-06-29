@@ -19,7 +19,7 @@ Content-Type: application/json
 }
 ```
 ### 응답 바디
-#### 로그인 성공시
+#### 회원가입 성공 시
 ##### token : api 접근을 위해 필요 
 ##### count : 최초 로그인 여부 -> 최초 로그인 false 라면 비밀번호 변경창 보여줄 것
 ```json
@@ -30,8 +30,16 @@ Content-Type: application/json
    "count": false
 }
  ```
-#### 로그인 실패시
-~~~
-LOGIN FAILED
-~~~
+#### 중복된 이메일
+```json
+{
+    "message": "email already exists"
+}
+```
+#### 중복된 username
+```json
+{
+    "message": "username already exists"
+}
+```
 ---
