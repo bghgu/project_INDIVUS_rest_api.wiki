@@ -40,32 +40,61 @@ Content-Type: application/json
 }
 ```
 ---
----
 ## 카테고리 조회
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
 GET | /selectCategory | 카테고리 조회
 
-### 요청 헤더
-~~~
-Content-Type: application/json
-~~~
-### 요청 바디
-```json
-{
-	"email" : "bghgu@naver.com",
-	"password" : "1234",
-	"username" : "ds"
-}
-```
+
 ### 응답 바디
-#### 회원가입 성공 시
-##### id : 카테고리 선택을 위해 필요
+##### category_like가 높은 순서대로 출력
 ```json
 {
-    "message": "success",
-    "id": 28
+    "result": [
+        {
+            "category_id": 0,
+            "category_name": "default",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 1,
+            "category_name": "수필",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 2,
+            "category_name": "일러스트",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 3,
+            "category_name": "소설",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 4,
+            "category_name": "사진",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 5,
+            "category_name": "디자인",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        },
+        {
+            "category_id": 6,
+            "category_name": "비디오",
+            "category_like": 0,
+            "category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+        }
+    ]
 }
  ```
 #### 중복된 이메일
