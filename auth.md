@@ -97,16 +97,4 @@ GET | /selectCategory | 카테고리 조회
     ]
 }
  ```
-#### 중복된 이메일
-```json
-{
-    "message": "email already exists"
-}
-```
-#### 중복된 username
-```json
-{
-    "message": "username already exists"
-}
-```
 ---
