@@ -39,7 +39,8 @@ Content-Type: application/json
     "message": "username already exists"
 }
 ```
-
+---
+---
 ## 카테고리 조회
 
 메소드 | 경로 | 짧은 설명
