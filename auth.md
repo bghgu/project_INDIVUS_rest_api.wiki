@@ -114,6 +114,13 @@ Content-Type: application/json
 	"categories" : [1, 2, 3, 4, 5] 
 }
 ```
+### 요청 바디
+```json
+{
+	"id" : 28,
+	"categories" : [0] 
+}
+```
 ### 응답 바디
 #### 카테고리 선택 성공
 ```json
