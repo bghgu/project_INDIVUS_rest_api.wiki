@@ -8,7 +8,7 @@ POST | /signup | 회원가입
 
 ### 요청 헤더
 ~~~
-Content-Type: application/x-www-form-urlencoded
+Content-Type: application/json
 ~~~
 ### 요청 바디
 ```json
