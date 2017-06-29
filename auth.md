@@ -135,3 +135,35 @@ Content-Type: application/json
 }
 ```
 ---
+## 로그인
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /login | 로그인
+
+### 요청 헤더
+~~~
+Content-Type: application/json
+~~~
+### 요청 바디
+```json
+{
+	"email" : "bghgu@naver.com",
+	"password" : "1234"
+}
+```
+### 응답 바디
+#### 카테고리 선택 성공
+```json
+{
+    "message": "login success",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJpYXQiOjE0OTg3MTMxMjIsImV4cCI6MTUwMTMwNTEyMn0.bahoerjlnT8dJXVaqlsGhIgx6hDalLqkuBJee4a2Pto"
+}
+ ```
+#### 중복된 카테고리 선택 
+```json
+{
+    "message": "Signup fail"
+}
+```
+---
