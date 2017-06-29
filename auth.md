@@ -166,10 +166,10 @@ Content-Type: application/json
     "message": "wrong password"
 }
 ```
-#### 잘못된 비밀번호
+#### 잘못된 이메일
 ```json
 {
-    "message": "wrong password"
+    "message": "wrong email"
 }
 ```
 ---
