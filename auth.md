@@ -1,29 +1,23 @@
 # 회원가입, 카테고리 선택, 로그인(`/`)
 ---
-## 로그인,토큰발급
+## 회원가입
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /auth | 로그인,토큰발급
+POST | /signup | 회원가입
 
 ### 요청 헤더
 ~~~
-Content-Type: application/json
+Content-Type: application/x-www-form-urlencoded
 ~~~
 ### 요청 바디
 ```json
 {
-  "username" : "핸드폰번호",
-  "password" : "비밀번호"
+	"email" : "bghgu@naver.com",
+	"password" : "1234",
+	"username" : "ds"
 }
 ```
-### 요청 바디(예시)
-```json
-{
-  "username" : "010-5151-1537",
-  "password" : "admin"
-}
- ```
 ### 응답 바디
 #### 로그인 성공시
 ##### token : api 접근을 위해 필요 
