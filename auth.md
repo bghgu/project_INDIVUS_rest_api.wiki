@@ -44,7 +44,7 @@ Content-Type: application/json
 #### 중복된 username
 ```json
 {
-    "message": "username check success"
+    "message": "username already exists"
 }
 ```
 ---
