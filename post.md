@@ -1,0 +1,96 @@
+# 컨텐츠(`/post`)
+---
+## 컨텐츠 작성
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /post/write | 컨텐츠 작성
+
+### 요청 헤더
+~~~
+Content-Type : application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	작업중
+}
+```
+### 응답 바디
+#### 컨텐츠 작성 성공
+```json
+{
+    "message": "write success"
+}
+ ```
+```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
+## 컨텐츠 수정
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /modify | 컨텐츠 수정
+
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	작업중
+}
+```
+### 응답 바디
+#### 컨텐츠 수정 성공
+```json
+{
+    "message": "write success"
+}
+ ```
+```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
+## 컨텐츠 삭제
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /drop | 회원가입 탈퇴
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"post_id" : 15
+}
+```
+### 응답 바디
+##### 컨텐츠 삭제 성공, 해당 컨텐츠의 댓글 및 컬렉션에 담긴 포스트 까지 삭제
+```json
+{
+    "message": "delete success"
+}
+ ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
