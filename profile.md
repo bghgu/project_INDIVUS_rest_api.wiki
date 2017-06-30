@@ -12,7 +12,7 @@ Content-Type : application/json
 Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
 ~~~
 ### 응답 바디
-#### 이메일 중복확인 성공
+#### 프로필 조회 성공
 ```json
 {
     "result": [
@@ -34,8 +34,14 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     ]
 }
 ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
 ---
-## 회원가입
+## 프로필 수정
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
@@ -44,18 +50,16 @@ POST | /signup | 회원가입
 ### 요청 헤더
 ~~~
 Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
 ~~~
 ### 요청 바디
 ```json
 {
-	"email" : "bghgu@naver.com",
-	"password" : "1234",
-	"username" : "ds"
+	작업중
 }
 ```
 ### 응답 바디
 #### 회원가입 성공 시
-##### id : 카테고리 선택을 위해 필요
 ```json
 {
     "message": "success",
