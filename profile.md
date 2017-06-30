@@ -32,7 +32,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "background_Image": null
         }
     ]
-}```
+}
+```
 ---
 ## 회원가입
 
