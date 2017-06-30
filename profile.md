@@ -83,10 +83,16 @@ Content-Type: application/json
 Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
 ~~~
 ### 응답 바디
-##### category_like가 높은 순서대로 출력
+##### 회원탈퇴 성공, 회원과 관련된 모든 데이터가 삭제
 ```json
 {
     "message": "drop success"
 }
  ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
 ---
