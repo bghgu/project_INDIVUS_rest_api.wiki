@@ -92,3 +92,48 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
+## 컨텐츠 상세 조회
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /view | 컨텐츠 상세 조회
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"post_id" : 15
+}
+```
+### 응답 바디
+##### 
+```json
+{
+    "result": [
+        {
+            "ID_creator": 53,
+            "post_id": 69,
+            "title": "제목 테스트",
+            "sub_title": "부제목 테스트",
+            "explain": "설명",
+            "content": "내용",
+            "comment": "ㅁㄴㅇㅁㄴㅇ",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498811236889.png",
+            "content_type": 0,
+            "posting_date": "2017-06-29T23:27:20.000Z",
+            "like_counts": 0,
+            "category_id": 1
+        }
+    ]
+}
+ ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
