@@ -77,7 +77,11 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
 GET | /drop | 회원가입 탈퇴
-
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
 ### 응답 바디
 ##### category_like가 높은 순서대로 출력
 ```json
