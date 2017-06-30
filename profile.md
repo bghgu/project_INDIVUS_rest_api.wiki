@@ -45,7 +45,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /signup | 회원가입
+POST | /modify | 프로필 수정
 
 ### 요청 헤더
 ~~~
@@ -59,32 +59,24 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ### 응답 바디
-#### 회원가입 성공 시
+#### 프로필 수정 성공
 ```json
 {
-    "message": "success",
-    "id": 28
+    "message": "modified success"
 }
  ```
-#### 중복된 이메일
+#### 토큰 검증 실패
 ```json
 {
-    "message": "email already exists"
-}
-```
-#### 중복된 username
-```json
-{
-    "message": "username already exists"
+    "message": "access denied"
 }
 ```
 ---
-## 카테고리 조회
+## 회원가입 탈퇴
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-GET | /selectCategory | 카테고리 조회
-
+GET | /drop | 회원가입 탈퇴
 
 ### 응답 바디
 ##### category_like가 높은 순서대로 출력
