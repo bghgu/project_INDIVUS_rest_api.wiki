@@ -54,7 +54,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
     "message": "write success"
 }
- ```
 ```
 #### 토큰 검증 실패
 ```json
