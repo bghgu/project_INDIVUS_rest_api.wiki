@@ -19,7 +19,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"explain" : "시놉시스",
 	"category_id" : "카테고리 번호",
 	"detail_categories" : [세부 카테고리 번호, 3개까지 가능],
-	"content_type" : "0",
+	"content_type" : "0은 단편, 1은 시리즈 물",
 	"content" : "내용, 아직 작업중",
 	"comment" : "크리에이터의 말",
 	"card_cover" : "커버 이미지 파일, form-data형식"
