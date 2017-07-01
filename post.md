@@ -28,7 +28,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	{
 	"title" : "디지몬 어드벤처",
 	"sub_title" : "안녕 디지몬",
 	"explain" : "선택받은 아이들",
@@ -38,7 +37,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"content" : "안녕 디지몬 내꿈을 꾸면서 잠이들래",
 	"comment" : "디지몬 친구들",
 	"card_cover" : "아구몬.jpg(이미지 파일)"
-}
 }
 ```
 ### 응답 바디
