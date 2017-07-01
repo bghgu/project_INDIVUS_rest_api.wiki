@@ -14,7 +14,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	작업중
+	"title" : 디지몬 어드벤처,
+
 }
 ```
 ### 응답 바디
