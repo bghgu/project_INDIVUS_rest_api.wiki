@@ -18,7 +18,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ### 응답 바디
-#### 작업중
+#### 해당 제목 게시글 출력
 ```json
 {
     "result": [
@@ -77,11 +77,11 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
-## 작업중
+## 크리에이터 검색
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-작업중 | /작업중 | 작업중
+POST | /creator-search | 크리에어터 검색
 
 ### 요청 헤더
 ~~~
@@ -91,77 +91,33 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	작업중
+	"keyword" : "ds"
 }
 ```
 ### 응답 바디
-#### 작업중
+#### 크리어이터 결과 출력
 ```json
 {
-    작업중
+    "result": [
+        {
+            "ID": 78,
+            "profile_photo": null,
+            "name": null,
+            "jobs": null,
+            "birth": null,
+            "tel": null,
+            "active_Area": null,
+            "like_counts": 0,
+            "condition_message": null,
+            "awards": null,
+            "gender": null,
+            "page": null,
+            "background_Image": null,
+            "username": "ds"
+        }
+    ]
 }
 ```
-#### 토큰 검증 실패
-```json
-{
-    "message": "access denied"
-}
-```
----
-## 작업중
-
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-작업중 | /작업중 | 작업중
-
-### 요청 헤더
-~~~
-Content-Type: application/json
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
-~~~
-### 요청 바디
-```json
-{
-	작업중
-}
-```
-### 응답 바디
-##### 작업중
-```json
-{
-    작업중
-}
- ```
-#### 토큰 검증 실패
-```json
-{
-    "message": "access denied"
-}
-```
----
-## 작업중
-
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-작업중 | /작업중 | 작업중
-### 요청 헤더
-~~~
-Content-Type: application/json
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
-~~~
-### 요청 바디
-```json
-{
-	작업중
-}
-```
-### 응답 바디
-##### 작업중
-```json
-{
-    작업중
-}
- ```
 #### 토큰 검증 실패
 ```json
 {
