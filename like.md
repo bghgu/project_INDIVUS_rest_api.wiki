@@ -30,7 +30,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"comment_detail_id" : 15
 }
 ```
-#### 
+#### 크리에이터 좋아요
 ```json
 {
 	"creator_id" : 76
