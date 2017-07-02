@@ -57,6 +57,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     ]
 }
 ```
+#### 존재하지 않는 포스트
+```json
+{
+    "message": "post does not exist"
+}
+```
 #### 토큰 검증 실패
 ```json
 {
@@ -87,6 +93,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
     "message": "comment writing success"
+}
+```
+#### 댓글 작성 실패
+```json
+{
+    "message": "comment writing failed"
 }
 ```
 #### 토큰 검증 실패
