@@ -127,7 +127,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	"post_id" : 15
+	"post_id" : 76
 }
 ```
 ### 응답 바디
