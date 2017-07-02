@@ -136,18 +136,23 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
     "result": [
         {
-            "ID_creator": 53,
-            "post_id": 69,
-            "title": "제목 테스트",
-            "sub_title": "부제목 테스트",
-            "explain": "설명",
-            "content": "내용",
-            "comment": "ㅁㄴㅇㅁㄴㅇ",
-            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498811236889.png",
+            "ID_creator": 78,
+            "post_id": 76,
+            "title": "디지몬 어드벤처",
+            "sub_title": "아구몬 진화",
+            "explain": "선택받은 아이들",
+            "content": "안녕 디지몬",
+            "comment": "안녕 디지몬 내꿈을 꾸면서 잠이들래",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
             "content_type": 0,
-            "posting_date": "2017-06-29T23:27:20.000Z",
-            "like_counts": 0,
-            "category_id": 1
+            "posting_date": "2017-06-30T23:40:02.000Z",
+            "like_counts": 1000,
+            "category_id": 1,
+            "collection_counts": 123,
+            "username": "ds",
+            "jobs": "PM",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "comment_counts": 15
         }
     ]
 }
