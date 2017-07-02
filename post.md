@@ -131,7 +131,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ### 응답 바디
-##### 
+##### 상세 글 내용
 ```json
 {
     "result": [
@@ -155,6 +155,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "comment_counts": 15
         }
     ]
+}
+ ```
+##### 존재하지 않는 포스트
+```json
+{
+    "message": "no post"
 }
  ```
 #### 토큰 검증 실패
