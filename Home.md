@@ -11,3 +11,7 @@ API명세서
  - [`/like/*` - 좋아요](like)
  - [`/comment/*` - 댓글](comment)
  - [`/comment_detail/*` - 대댓글](comment_detail)
+ - [`/collection/*` - 컬렉션](collection)
+ - [`/collection_detail/*` - 세부 컬렉션](collection_detail)
+ - [`/series/*` - 시리즈](series)
+ - [`/series_detail/*` - 세부 시리즈](series_detail)
