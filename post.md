@@ -32,7 +32,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"sub_title" : "안녕 디지몬",
 	"explain" : "선택받은 아이들",
 	"category_id" : "1",
-	"detail_categories" : [2,3,4],
+	"detail_categories" : [30, 23, 11],
 	"content_type" : "1",
 	"content" : "안녕 디지몬 내꿈을 꾸면서 잠이들래",
 	"comment" : "디지몬 친구들",
