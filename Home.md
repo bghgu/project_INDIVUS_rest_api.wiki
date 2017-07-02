@@ -15,3 +15,4 @@ API명세서
  - [`/collection_detail/*` - 세부 컬렉션](collection_detail)
  - [`/series/*` - 시리즈](series)
  - [`/series_detail/*` - 세부 시리즈](series_detail)
+ - [`/closet/*` - 클로젯](closet)
