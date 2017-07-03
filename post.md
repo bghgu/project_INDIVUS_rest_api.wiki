@@ -226,3 +226,55 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
+## 컨텐츠 시리즈 보기
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /view-series | 현재 컨텐츠 시리즈
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"post_id" : 76,
+	"title" : "디지몬 어드벤처"
+}
+```
+### 응답 바디
+##### 상세 글 내용
+```json
+{
+    "result": [
+        {
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+            "title": "디지몬 어드벤처",
+            "sub_title": "아구몬 진화",
+            "view_counts": 0,
+            "posting_date": "2017-06-30T23:40:02.000Z"
+        },
+        {
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+            "title": "디지몬 어드벤처",
+            "sub_title": "안녕 디지몬",
+            "view_counts": 0,
+            "posting_date": "2017-07-01T06:27:05.000Z"
+        }
+    ]
+}
+ ```
+##### 존재하지 않는 포스트
+```json
+{
+    "message": "no series"
+}
+ ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
