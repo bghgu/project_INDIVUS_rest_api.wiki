@@ -61,7 +61,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /작업중 | 좋아요(포스트, 댓글, 대댓글, 크리에이터)
+POST | /like | 좋아요(포스트, 댓글, 대댓글, 크리에이터)
 
 ### 요청 헤더
 ~~~
