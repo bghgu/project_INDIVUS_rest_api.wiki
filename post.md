@@ -150,9 +150,65 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "category_id": 1,
             "collection_counts": 123,
             "username": "ds",
-            "jobs": "PM",
+            "jobs": "개발자",
             "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-            "comment_counts": 15
+            "comment_counts": 15,
+            "recommends": [
+                {
+                    "post_id": 76,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+                    "title": "디지몬 어드벤처",
+                    "sub_title": "아구몬 진화"
+                },
+                {
+                    "post_id": 82,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915387386.jpg",
+                    "title": "1",
+                    "sub_title": "1"
+                },
+                {
+                    "post_id": 116,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+                    "title": "디지몬 어드벤처",
+                    "sub_title": "안녕 디지몬"
+                },
+                {
+                    "post_id": 77,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403353.jpg",
+                    "title": "1",
+                    "sub_title": "1"
+                },
+                {
+                    "post_id": 83,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388032.jpg",
+                    "title": "1",
+                    "sub_title": "1"
+                },
+                {
+                    "post_id": 117,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974467624.jpg",
+                    "title": "제목",
+                    "sub_title": "부제"
+                },
+                {
+                    "post_id": 78,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
+                    "title": "1",
+                    "sub_title": "1"
+                },
+                {
+                    "post_id": 84,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388709.jpg",
+                    "title": "1",
+                    "sub_title": "1"
+                },
+                {
+                    "post_id": 118,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974503957.jpg",
+                    "title": "제목",
+                    "sub_title": "부제"
+                }
+            ]
         }
     ]
 }
