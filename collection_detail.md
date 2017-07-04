@@ -1,4 +1,4 @@
-#  세부 컬렉션(`/collection_detail`)
+#  세부 컬렉션(`/collection-detail`)
 ---
 ## 세부 컬렉션 보기
 
