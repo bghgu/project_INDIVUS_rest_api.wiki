@@ -1,4 +1,4 @@
-# 대댓글 작성(`/comment_detail`)
+# 대댓글 작성(`/comment-detail`)
 ---
 ## 대댓글 보기
 
