@@ -55,11 +55,14 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
 	"result": [
 		{
-			"ID": 78,
-			"follower_id": 79,
-			"follower_date": "2017-07-02T01:45:44.000Z",
-			"following_boolean": 1
-		}
+      "ID": 78,
+      "follower_id": 79,
+      "follower_date": "2017-07-02T01:45:44.000Z",
+      "following_boolean": 1,
+      "jobs": "PM",
+      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+      "username": "dsqwe"
+    }
 	]
 }
 ```
@@ -94,23 +97,32 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
 	"result": [
 		{
-			"ID": 78,
-			"following_id": 79,
-			"following_date": "2017-07-02T01:32:29.000Z",
-			"follower_boolean": 1
-		},
-		{
-			"ID": 78,
-			"following_id": 80,
-			"following_date": "2017-07-02T01:32:37.000Z",
-			"follower_boolean": 0
-		},
-		{
-			"ID": 78,
-			"following_id": 81,
-			"following_date": "2017-07-02T01:32:45.000Z",
-			"follower_boolean": 0
-		}
+      "ID": 78,
+      "following_id": 79,
+      "following_date": "2017-07-02T01:32:29.000Z",
+      "follower_boolean": 1,
+      "jobs": "PM",
+      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+      "username": "dsqwe"
+    },
+    {
+      "ID": 78,
+      "following_id": 80,
+      "following_date": "2017-07-02T01:32:37.000Z",
+      "follower_boolean": 0,
+      "jobs": "개발자",
+      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+      "username": "dsqweasdasd"
+    },
+    {
+      "ID": 78,
+      "following_id": 81,
+      "following_date": "2017-07-02T01:32:45.000Z",
+      "follower_boolean": 0,
+      "jobs": "개발자",
+      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+      "username": "dsqweasdasdqwdqwd"
+    }
 	]
 }
 ```
