@@ -18,25 +18,27 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"sub_title" : "부제",
 	"explain" : "시놉시스",
 	"category_id" : "카테고리 번호",
-	"detail_categories" : [12, 15, 20],
-	"content_type" : "0은 단편, 1은 시리즈 물",
-	"content" : "내용, 아직 작업중",
+	"keycard" : ["SF","로맨스","판타지"],
 	"comment" : "크리에이터의 말",
-	"card_cover" : "커버 이미지 파일, form-data형식"
+	"content_type" : "0은 단편, 1은 시리즈 물",
+	"card_cover" : "커버 이미지 파일, form-data형식",
+	"contents" : ["텍스트", "텍스트", "텍스트", 이미지, 이미지, "텍스트", "텍스트", "텍스트", 이미지, 이미지,"form-data형식, 키값은 모두 contents"],
+	"each_content_type" : "0은 텍스트, 1은 이미지, 스트링 값"
 }
 ```
 ### 요청 바디
 ```json
 {
-	"title" : "디지몬 어드벤처",
-	"sub_title" : "안녕 디지몬",
-	"explain" : "선택받은 아이들",
-	"category_id" : "1",
-	"detail_categories" : [30, 23, 11],
-	"content_type" : "1",
-	"content" : "안녕 디지몬 내꿈을 꾸면서 잠이들래",
-	"comment" : "디지몬 친구들",
-	"card_cover" : "아구몬.jpg(이미지 파일)"
+	"title" : "제목",
+	"sub_title" : "부제",
+	"explain" : "시놉시스",
+	"category_id" : "카테고리 번호",
+	"keycard" : ["SF","로맨스","판타지"],
+	"comment" : "크리에이터의 말",
+	"content_type" : "0은 단편, 1은 시리즈 물",
+	"card_cover" : "커버 이미지 파일, form-data형식",
+	"contents" : ["텍스트", "텍스트", "텍스트", 이미지, 이미지, "텍스트", "텍스트", "텍스트", 이미지, 이미지 "form-data형식, 키값은 모두 contents"],
+	"each_content_type" : "0001100011"
 }
 ```
 ### 응답 바디
@@ -127,7 +129,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	"post_id" : 76
+	"post_id" : 163
 }
 ```
 ### 응답 바디
@@ -136,23 +138,23 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
     "result": [
         {
-            "ID_creator": 78,
-            "post_id": 76,
-            "title": "디지몬 어드벤처",
-            "sub_title": "아구몬 진화",
-            "explain": "선택받은 아이들",
-            "content": "안녕 디지몬",
-            "comment": "안녕 디지몬 내꿈을 꾸면서 잠이들래",
-            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
-            "content_type": 0,
-            "posting_date": "2017-06-30T23:40:02.000Z",
-            "like_counts": 1000,
+            "ID_creator": 151,
+            "post_id": 163,
+            "title": "포켓몬스터",
+            "sub_title": "7월 3일",
+            "explain": "7월 3일 ",
+            "comment": "7월 3일",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg",
+            "content_type": 1,
+            "posting_date": "2017-07-03T23:32:29.000Z",
+            "like_counts": 0,
             "category_id": 1,
-            "collection_counts": 123,
-            "username": "ds",
+            "collection_counts": 0,
+            "view_counts": 0,
+            "username": "이태우",
             "jobs": "개발자",
-            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-            "comment_counts": 15,
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "comment_counts": 0,
             "recommends": [
                 {
                     "post_id": 76,
@@ -163,8 +165,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
                 {
                     "post_id": 82,
                     "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915387386.jpg",
-                    "title": "1",
-                    "sub_title": "1"
+                    "title": "디지몬 어드벤처 트라이",
+                    "sub_title": "파피몬 진화"
                 },
                 {
                     "post_id": 116,
@@ -173,10 +175,16 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
                     "sub_title": "안녕 디지몬"
                 },
                 {
+                    "post_id": 163,
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg",
+                    "title": "포켓몬스터",
+                    "sub_title": "7월 3일"
+                },
+                {
                     "post_id": 77,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403353.jpg",
-                    "title": "1",
-                    "sub_title": "1"
+                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499090899782.jpg",
+                    "title": "안녕 이태우",
+                    "sub_title": "이태우 진화"
                 },
                 {
                     "post_id": 83,
@@ -193,8 +201,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
                 {
                     "post_id": 78,
                     "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
-                    "title": "1",
-                    "sub_title": "1"
+                    "title": "디지몬 테이머즈",
+                    "sub_title": "길몬 진화"
                 },
                 {
                     "post_id": 84,
@@ -207,6 +215,48 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
                     "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974503957.jpg",
                     "title": "제목",
                     "sub_title": "부제"
+                }
+            ],
+            "contents": [
+                {
+                    "type": "text",
+                    "contents": "0번째 "
+                },
+                {
+                    "type": "text",
+                    "contents": "1번째 "
+                },
+                {
+                    "type": "text",
+                    "contents": "2번째"
+                },
+                {
+                    "type": "image",
+                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg"
+                },
+                {
+                    "type": "image",
+                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg"
+                },
+                {
+                    "type": "text",
+                    "contents": "3번째 "
+                },
+                {
+                    "type": "text",
+                    "contents": "4번째 "
+                },
+                {
+                    "type": "text",
+                    "contents": "5번째 "
+                },
+                {
+                    "type": "image",
+                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149068.jpg"
+                },
+                {
+                    "type": "image",
+                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149068.jpg"
                 }
             ]
         }
