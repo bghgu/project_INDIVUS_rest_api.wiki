@@ -54,16 +54,16 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"result": [
-		{
-      "ID": 78,
-      "follower_id": 79,
-      "follower_date": "2017-07-02T01:45:44.000Z",
-      "following_boolean": 1,
-      "jobs": "PM",
-      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-      "username": "dsqwe"
-    }
-	]
+	{
+              "ID": 78,
+              "follower_id": 79,
+              "follower_date": "2017-07-02T01:45:44.000Z",
+              "following_boolean": 1,
+              "jobs": "PM",
+              "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+              "username": "dsqwe"
+        }
+    ]
 }
 ```
 #### 존재하지 않는 아이디를 요청할 경우
