@@ -70,7 +70,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```
 ---
 
-## 카테고리 리스트 조회
+## 키카드 리스트 조회
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
