@@ -15,23 +15,19 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 프로필 조회 성공
 ```json
 {
-    "result": [
-        {
-            "ID": 67,
-            "profile_photo": null,
-            "name": null,
-            "jobs": null,
-            "birth": null,
-            "tel": null,
-            "active_Area": null,
-            "like_counts": 0,
-            "condition_message": null,
-            "awards": null,
-            "gender": null,
-            "page": null,
-            "background_Image": null
-        }
-    ]
+    "ID": 78,
+    "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+    "name": "배다슬",
+    "jobs": "개발자",
+    "birth": null,
+    "tel": null,
+    "active_Area": "서울",
+    "like_counts": 100,
+    "condition_message": "나는 개발자다",
+    "awards": null,
+    "gender": 0,
+    "page": null,
+    "background_Image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
 }
 ```
 #### 토큰 검증 실패
