@@ -20,12 +20,14 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	{
               "post_id": 76,
               "ID_creator": 78,
-              "series_name": "디지몬 어드벤처"
+              "series_name": "디지몬 어드벤처",
+              "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg"
         },
         {
               "post_id": 104,
               "ID_creator": 78,
-              "series_name": "어벤저스"
+              "series_name": "어벤저스",
+              "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498918408347.jpg"
         }
     ]
 }
