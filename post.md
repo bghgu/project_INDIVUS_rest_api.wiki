@@ -136,129 +136,149 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ##### 상세 글 내용
 ```json
 {
-    "result": [
+    "ID_creator": 151,
+    "post_id": 168,
+    "title": "포켓몬스터",
+    "sub_title": "7월 3일",
+    "explain": "7월 3일 ",
+    "comment": "7월 3일",
+    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661704.jpg",
+    "content_type": 1,
+    "posting_date": "2017-07-04T03:01:02.000Z",
+    "like_counts": 0,
+    "category_id": 1,
+    "collection_counts": 0,
+    "view_counts": 0,
+    "username": "이태우sad",
+    "jobs": "개발자",
+    "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+    "comment_counts": 0,
+    "recommends": [
         {
-            "ID_creator": 151,
+            "post_id": 76,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+            "title": "디지몬 어드벤처",
+            "sub_title": "아구몬 진화"
+        },
+        {
+            "post_id": 82,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915387386.jpg",
+            "title": "디지몬 어드벤처 트라이",
+            "sub_title": "파피몬 진화"
+        },
+        {
+            "post_id": 116,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+            "title": "디지몬 어드벤처",
+            "sub_title": "안녕 디지몬"
+        },
+        {
             "post_id": 163,
-            "title": "포켓몬스터",
-            "sub_title": "7월 3일",
-            "explain": "7월 3일 ",
-            "comment": "7월 3일",
             "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg",
-            "content_type": 1,
-            "posting_date": "2017-07-03T23:32:29.000Z",
-            "like_counts": 0,
-            "category_id": 1,
-            "collection_counts": 0,
-            "view_counts": 0,
-            "username": "이태우",
-            "jobs": "개발자",
-            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
-            "comment_counts": 0,
-            "recommends": [
-                {
-                    "post_id": 76,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
-                    "title": "디지몬 어드벤처",
-                    "sub_title": "아구몬 진화"
-                },
-                {
-                    "post_id": 82,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915387386.jpg",
-                    "title": "디지몬 어드벤처 트라이",
-                    "sub_title": "파피몬 진화"
-                },
-                {
-                    "post_id": 116,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
-                    "title": "디지몬 어드벤처",
-                    "sub_title": "안녕 디지몬"
-                },
-                {
-                    "post_id": 163,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg",
-                    "title": "포켓몬스터",
-                    "sub_title": "7월 3일"
-                },
-                {
-                    "post_id": 77,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499090899782.jpg",
-                    "title": "안녕 이태우",
-                    "sub_title": "이태우 진화"
-                },
-                {
-                    "post_id": 83,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388032.jpg",
-                    "title": "1",
-                    "sub_title": "1"
-                },
-                {
-                    "post_id": 117,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974467624.jpg",
-                    "title": "제목",
-                    "sub_title": "부제"
-                },
-                {
-                    "post_id": 78,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
-                    "title": "디지몬 테이머즈",
-                    "sub_title": "길몬 진화"
-                },
-                {
-                    "post_id": 84,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388709.jpg",
-                    "title": "1",
-                    "sub_title": "1"
-                },
-                {
-                    "post_id": 118,
-                    "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974503957.jpg",
-                    "title": "제목",
-                    "sub_title": "부제"
-                }
-            ],
-            "contents": [
-                {
-                    "type": "text",
-                    "contents": "0번째 "
-                },
-                {
-                    "type": "text",
-                    "contents": "1번째 "
-                },
-                {
-                    "type": "text",
-                    "contents": "2번째"
-                },
-                {
-                    "type": "image",
-                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg"
-                },
-                {
-                    "type": "image",
-                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149015.jpg"
-                },
-                {
-                    "type": "text",
-                    "contents": "3번째 "
-                },
-                {
-                    "type": "text",
-                    "contents": "4번째 "
-                },
-                {
-                    "type": "text",
-                    "contents": "5번째 "
-                },
-                {
-                    "type": "image",
-                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149068.jpg"
-                },
-                {
-                    "type": "image",
-                    "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499157149068.jpg"
-                }
-            ]
+            "title": "포켓몬스터",
+            "sub_title": "7월 3일"
+        },
+        {
+            "post_id": 166,
+            "card_cover": null,
+            "title": "포켓몬스터",
+            "sub_title": "7월 3일"
+        },
+        {
+            "post_id": 168,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661704.jpg",
+            "title": "포켓몬스터",
+            "sub_title": "7월 3일"
+        },
+        {
+            "post_id": 169,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499174662472.jpg",
+            "title": "디지몬 테이머즈",
+            "sub_title": "7월 4일"
+        },
+        {
+            "post_id": 170,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/SF.png",
+            "title": "디지몬 테이머즈",
+            "sub_title": "7월 4일"
+        },
+        {
+            "post_id": 77,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499090899782.jpg",
+            "title": "안녕 이태우",
+            "sub_title": "이태우 진화"
+        },
+        {
+            "post_id": 83,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388032.jpg",
+            "title": "1",
+            "sub_title": "1"
+        },
+        {
+            "post_id": 117,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974467624.jpg",
+            "title": "제목",
+            "sub_title": "부제"
+        },
+        {
+            "post_id": 78,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
+            "title": "디지몬 테이머즈",
+            "sub_title": "길몬 진화"
+        },
+        {
+            "post_id": 84,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388709.jpg",
+            "title": "1",
+            "sub_title": "1"
+        },
+        {
+            "post_id": 118,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498974503957.jpg",
+            "title": "제목",
+            "sub_title": "부제"
+        }
+    ],
+    "contents": [
+        {
+            "type": "text",
+            "contents": "0번째 "
+        },
+        {
+            "type": "text",
+            "contents": "1번째 "
+        },
+        {
+            "type": "text",
+            "contents": "2번째"
+        },
+        {
+            "type": "image",
+            "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661706.jpg"
+        },
+        {
+            "type": "image",
+            "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661739.jpg"
+        },
+        {
+            "type": "text",
+            "contents": "3번째 "
+        },
+        {
+            "type": "text",
+            "contents": "4번째 "
+        },
+        {
+            "type": "text",
+            "contents": "5번째 "
+        },
+        {
+            "type": "image",
+            "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661743.jpg"
+        },
+        {
+            "type": "image",
+            "contents": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499169661747.jpg"
         }
     ]
 }
