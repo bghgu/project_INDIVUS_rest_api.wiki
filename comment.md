@@ -14,7 +14,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	"post_id" : 78
+	"post_id" : 116
 }
 ```
 ### 응답 바디
@@ -22,39 +22,39 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
     "result": [
-			{
-				"comment_id": 9,
-				"post_id": 116,
-				"ID": 78,
-				"contents": "ㅁㄴㅇㅁㄴㄹㅇㄴㄹ",
-				"comment_date": "2017-07-01T18:08:21.000Z",
-				"like_counts": 0,
-				"jobs": "개발자",
-				"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-				"username": "ds"
-			},
-			{
-				"comment_id": 10,
-				"post_id": 116,
-				"ID": 78,
-				"contents": "ㅁㄴㅇㅁㄴㄹㅇㄴㄹ",
-				"comment_date": "2017-07-01T18:08:22.000Z",
-				"like_counts": 0,
-				"jobs": "개발자",
-				"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-				"username": "ds"
-			},
-			{
-				"comment_id": 11,
-				"post_id": 116,
-				"ID": 78,
-				"contents": "수정할 댓글",
-				"comment_date": "2017-07-01T18:08:23.000Z",
-				"like_counts": 0,
-				"jobs": "개발자",
-				"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-				"username": "ds"
-			}
+	{
+		"comment_id": 9,
+		"post_id": 116,
+		"ID": 78,
+		"contents": "ㅁㄴㅇㅁㄴㄹㅇㄴㄹ",
+		"comment_date": "2017-07-01T18:08:21.000Z",
+		"like_counts": 0,
+		"jobs": "개발자",
+		"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+		"username": "ds"
+	},
+	{
+		"comment_id": 10,
+		"post_id": 116,
+		"ID": 78,
+		"contents": "ㅁㄴㅇㅁㄴㄹㅇㄴㄹ",
+		"comment_date": "2017-07-01T18:08:22.000Z",
+		"like_counts": 0,
+		"jobs": "개발자",
+		"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+		"username": "ds"
+	},
+	{
+		"comment_id": 11,
+		"post_id": 116,
+		"ID": 78,
+		"contents": "수정할 댓글",
+		"comment_date": "2017-07-01T18:08:23.000Z",
+		"like_counts": 0,
+		"jobs": "개발자",
+		"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+		"username": "ds"
+	}
     ]
 }
 ```
