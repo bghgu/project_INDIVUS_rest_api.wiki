@@ -22,17 +22,17 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"result": [
-    {
-      "comment_detail_id": 13,
-      "comment_id": 9,
-      "ID": 78,
-      "contents": "asdfaadsfa",
-      "comment_date": "0000-00-00 00:00:00",
-      "like_counts": 0,
-      "jobs": "개발자",
-      "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-      "username": "ds"
-    }
+    	{
+      		"comment_detail_id": 13,
+      		"comment_id": 9,
+      		"ID": 78,
+      		"contents": "asdfaadsfa",
+      		"comment_date": "0000-00-00 00:00:00",
+      		"like_counts": 0,
+      		"jobs": "개발자",
+      		"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+      		"username": "ds"
+    	}
   ]
 }
 ```
