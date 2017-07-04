@@ -17,17 +17,17 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"result": [
-		{
-      "post_id": 76,
-      "ID_creator": 78,
-      "series_name": "디지몬 어드벤처"
-    },
-    {
-      "post_id": 104,
-      "ID_creator": 78,
-      "series_name": "어벤저스"
-    }
-	]
+	{
+              "post_id": 76,
+              "ID_creator": 78,
+              "series_name": "디지몬 어드벤처"
+        },
+        {
+              "post_id": 104,
+              "ID_creator": 78,
+              "series_name": "어벤저스"
+        }
+    ]
 }
 ```
 #### 존재하지 않는 ID일 경우
