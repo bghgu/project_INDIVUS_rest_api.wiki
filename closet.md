@@ -17,15 +17,15 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"result": [
-		{
+	{
 	      	"ID": 78,
 	      	"category_id": 5
-	    },
-	    {
+	},
+	{
 	      	"ID": 78,
 	      	"keycard_id": 1
-	    }
-  	]
+	}
+    ]
 }
 ```
 #### 존재하지 않는 ID일 경우
@@ -59,19 +59,19 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"result": [
-		{
+	{
 	      	"category_id": 6,
 	      	"category_name": "디자인",
 	      	"category_like": 123,
 	      	"category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
-	    },
-	    {
+	},
+	{
 	      	"keycard_id": 1,
 	      	"keycard_name": "판타지",
 	      	"like_counts": 0,
 	      	"keycard_image": null
-	    }
-	]
+	}
+    ]
 }
 ```
 #### 카테고리, 키카드 전체 보여주기 실패
