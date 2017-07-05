@@ -16,18 +16,41 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 해당 ID의 시리즈(워크룸) 리스트
 ```json
 {
-	"result": [
-	{
-              "post_id": 76,
-              "ID_creator": 78,
-              "series_name": "디지몬 어드벤처",
-              "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg"
+    "result": [
+        {
+            "post_id": 78,
+            "ID_creator": 78,
+            "series_name": "test",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
+            "series_counts": 0
         },
         {
-              "post_id": 104,
-              "ID_creator": 78,
-              "series_name": "어벤저스",
-              "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498918408347.jpg"
+            "post_id": 76,
+            "ID_creator": 78,
+            "series_name": "디지몬 어드벤처",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
+            "series_counts": 2
+        },
+        {
+            "post_id": 104,
+            "ID_creator": 78,
+            "series_name": "어벤저스",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498918408347.jpg",
+            "series_counts": 21
+        },
+        {
+            "post_id": 83,
+            "ID_creator": 78,
+            "series_name": "해리포터",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915388032.jpg",
+            "series_counts": 0
+        },
+        {
+            "post_id": 0,
+            "ID_creator": 78,
+            "series_name": "단편",
+            "card_cover": null,
+            "series_counts": 1
         }
     ]
 }
