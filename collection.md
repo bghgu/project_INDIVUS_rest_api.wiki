@@ -16,14 +16,22 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 해당 ID의 컬렉션 리스트
 ```json
 {
-	"result": [
-		{
-			"collection_id": 1,
-			"collection_name": "디지몬 어드벤처",
-			"collection_date": "2017-07-02T05:45:44.000Z",
-			"ID": 78
-		}
-	]
+    "result": [
+        {
+            "collection_id": 1,
+            "collection_name": "디지몬 어드벤처",
+            "collection_date": "2017-07-02T05:45:44.000Z",
+            "ID": 78,
+            "collection_counts": 1
+        },
+        {
+            "collection_id": 18,
+            "collection_name": "콜렉션생성테스투",
+            "collection_date": "2017-07-02T18:28:11.000Z",
+            "ID": 78,
+            "collection_counts": 0
+        }
+    ]
 }
 ```
 #### 존재하지 않는 ID일 경우
