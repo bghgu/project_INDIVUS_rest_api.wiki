@@ -16,15 +16,73 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 해당 ID의 클로젯
 ```json
 {
-	"result": [
-	{
-	      	"ID": 78,
-	      	"category_id": 5
-	},
-	{
-	      	"ID": 78,
-	      	"keycard_id": 1
-	}
+    "result": [
+        {
+            "type": "category",
+            "card_id": 1,
+            "card_name": "소설",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/소설.png"
+        },
+        {
+            "type": "category",
+            "card_id": 2,
+            "card_name": "에세이",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/에세이.png"
+        },
+        {
+            "type": "category",
+            "card_id": 3,
+            "card_name": "매거진",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/매거진.png"
+        },
+        {
+            "type": "category",
+            "card_id": 4,
+            "card_name": "일러스트",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/일러스트.png"
+        },
+        {
+            "type": "category",
+            "card_id": 5,
+            "card_name": "사진",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/사진.png"
+        },
+        {
+            "type": "category",
+            "card_id": 6,
+            "card_name": "디자인",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/디자인.png"
+        },
+        {
+            "type": "keycard",
+            "card_id": 1,
+            "card_name": "판타지",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/판타지.png"
+        },
+        {
+            "type": "keycard",
+            "card_id": 2,
+            "card_name": "SF",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/SF.png"
+        },
+        {
+            "type": "keycard",
+            "card_id": 10,
+            "card_name": "데일리",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/데일리.png"
+        },
+        {
+            "type": "keycard",
+            "card_id": 15,
+            "card_name": "문화",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/문화.png"
+        },
+        {
+            "type": "keycard",
+            "card_id": 23,
+            "card_name": "삽화",
+            "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/삽화.png"
+        }
     ]
 }
 ```
