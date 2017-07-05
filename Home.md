@@ -17,3 +17,4 @@ API명세서
  - [`/series-detail/*` - 세부 시리즈](series_detail)
  - [`/closet/*` - 클로젯](closet)
  - [`/list/*` - 카테고리 & 키카드 리스트](list)
+ - [`/notice/*` - 알림](notice)
