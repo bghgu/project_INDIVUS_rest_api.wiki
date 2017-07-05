@@ -93,8 +93,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
     "result": [
         {
-            "ID": 78,
-            "profile_photo": null,
+            "ID": 87,
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
             "name": null,
             "jobs": null,
             "birth": null,
@@ -106,7 +106,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "gender": null,
             "page": null,
             "background_Image": null,
-            "username": "ds"
+            "username": "태우",
+            "follower_counts": 0
         }
     ]
 }
