@@ -28,14 +28,18 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "title": "디지몬 어드벤처",
             "sub_title": "아구몬 진화",
             "explain": "선택받은 아이들",
-            "content": "안녕 디지몬",
             "comment": "안녕 디지몬 내꿈을 꾸면서 잠이들래",
             "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
-            "content_type": 0,
+            "content_type": 1,
             "posting_date": "2017-06-30T23:40:02.000Z",
             "like_counts": 1000,
             "category_id": 1,
-            "collection_counts": 123
+            "collection_counts": 123,
+            "view_counts": 123,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "username": "배다슬",
+            "comment_counts": 15
         },
         {
             "ID_creator": 78,
@@ -43,14 +47,18 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "title": "디지몬 어드벤처",
             "sub_title": "안녕 디지몬",
             "explain": "선택받은 아이들",
-            "content": "안녕 디지몬 내꿈을 꾸면서 잠이들래",
             "comment": "디지몬 친구들",
             "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
             "content_type": 1,
             "posting_date": "2017-07-01T06:27:05.000Z",
             "like_counts": 4,
             "category_id": 1,
-            "collection_counts": 0
+            "collection_counts": 0,
+            "view_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "username": "배다슬",
+            "comment_counts": 3
         }
     ]
 }
