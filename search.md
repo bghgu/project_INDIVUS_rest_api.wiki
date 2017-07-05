@@ -14,7 +14,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	"keyword" : "디지몬 어드벤처"
+	"keyword" : "디지몬"
 }
 ```
 ### 응답 바디
@@ -43,6 +43,63 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
         },
         {
             "ID_creator": 78,
+            "post_id": 78,
+            "title": "디지몬 테이머즈",
+            "sub_title": "길몬 진화",
+            "explain": "메탈가루몬",
+            "comment": "안녕 디좀",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
+            "content_type": 1,
+            "posting_date": "2017-06-30T23:40:03.000Z",
+            "like_counts": 123,
+            "category_id": 1,
+            "collection_counts": 4545,
+            "view_counts": 253325,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "username": "배다슬",
+            "comment_counts": 0
+        },
+        {
+            "ID_creator": 78,
+            "post_id": 79,
+            "title": "디지몬 프론티어",
+            "sub_title": "파닥몬 진화",
+            "explain": "오메가몬",
+            "comment": "친구들 모두안녕",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403914.jpg",
+            "content_type": 1,
+            "posting_date": "2017-06-30T23:40:04.000Z",
+            "like_counts": 142,
+            "category_id": 1,
+            "collection_counts": 123,
+            "view_counts": 235,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "username": "배다슬",
+            "comment_counts": 0
+        },
+        {
+            "ID_creator": 78,
+            "post_id": 82,
+            "title": "디지몬 어드벤처 트라이",
+            "sub_title": "파피몬 진화",
+            "explain": "황제드라몬",
+            "comment": "안녕 디지몬",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498915387386.jpg",
+            "content_type": 1,
+            "posting_date": "2017-07-01T04:23:07.000Z",
+            "like_counts": 235,
+            "category_id": 1,
+            "collection_counts": 45,
+            "view_counts": 235,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+            "username": "배다슬",
+            "comment_counts": 0
+        },
+        {
+            "ID_creator": 78,
             "post_id": 116,
             "title": "디지몬 어드벤처",
             "sub_title": "안녕 디지몬",
@@ -59,6 +116,44 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
             "username": "배다슬",
             "comment_counts": 3
+        },
+        {
+            "ID_creator": 151,
+            "post_id": 169,
+            "title": "디지몬 테이머즈",
+            "sub_title": "7월 4일",
+            "explain": "7월 4일",
+            "comment": "7월 4일",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499174662472.jpg",
+            "content_type": 1,
+            "posting_date": "2017-07-04T04:24:24.000Z",
+            "like_counts": 0,
+            "category_id": 2,
+            "collection_counts": 0,
+            "view_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "username": "이태우sad",
+            "comment_counts": 0
+        },
+        {
+            "ID_creator": 151,
+            "post_id": 170,
+            "title": "디지몬 테이머즈",
+            "sub_title": "7월 4일",
+            "explain": "7월 4일",
+            "comment": "7월 4일",
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/SF.png",
+            "content_type": 1,
+            "posting_date": "2017-07-04T04:33:05.000Z",
+            "like_counts": 0,
+            "category_id": 2,
+            "collection_counts": 0,
+            "view_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "username": "이태우sad",
+            "comment_counts": 0
         }
     ]
 }
