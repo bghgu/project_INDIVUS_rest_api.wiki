@@ -49,7 +49,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "post_id": 0,
             "ID_creator": 78,
             "series_name": "단편",
-            "card_cover": null,
+            "card_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499174662472.jpg",
             "series_counts": 1
         }
     ]
