@@ -13,7 +13,7 @@ API명세서
  - [`/comment-detail/*` - 대댓글](comment_detail)
  - [`/collection/*` - 컬렉션](collection)
  - [`/collection-detail/*` - 세부 컬렉션](collection_detail)
- - [`/series/*` - 시리즈](series)
+ - [`/series/*` - 시리즈(워크룸)](series)
  - [`/series-detail/*` - 세부 시리즈](series_detail)
  - [`/closet/*` - 클로젯](closet)
  - [`/list/*` - 카테고리 & 키카드 리스트](list)
