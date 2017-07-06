@@ -16,7 +16,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
     "ID": 78,
-    "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
+    "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
     "name": "배다슬",
     "jobs": "개발자",
     "birth": null,
@@ -27,8 +27,8 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     "condition_message": "나는 개발자다",
     "awards": null,
     "gender": 0,
-    "page": null,
-    "background_Image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
+    "email": null,
+    "background_Image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/SF.png"
 }
 ```
 #### 토큰 검증 실패
