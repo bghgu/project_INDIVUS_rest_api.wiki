@@ -23,7 +23,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     "tel": null,
     "active_Area": "서울",
     "follower_counts": 1,
-    "folloing_counts": 5,
+    "following_counts": 5,
     "condition_message": "나는 개발자다",
     "awards": null,
     "gender": 0,
