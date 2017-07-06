@@ -4,7 +4,7 @@
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-GET | /all-list | 카테고리 & 키카드 리스트(좋아요 내림차순)
+GET | /all-list | 카테고리 & 키카드 리스트 조회(좋아요 내림차순)
 
 ### 요청 헤더
 ~~~
@@ -13,7 +13,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ~~~
 
 ### 응답 바디
-#### 키카드 리스트 조회 성공
+#### 카테고리 & 키카드 리스트 조회 성공
 ```json
 {
     "category_result": [
