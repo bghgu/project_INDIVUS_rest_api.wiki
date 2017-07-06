@@ -65,13 +65,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "text": "황유선님이 배다슬님의 컨텐츠에 놀라움을 표현했습니다!"
         },
         {
-            "notice_id": 5,
-            "opponent_ID": 83,
-            "date": "0000-00-00 00:00:00",
-            "username": "이충엽",
-            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
-        },
-        {
             "notice_id": 6,
             "opponent_ID": 84,
             "date": "0000-00-00 00:00:00",
@@ -82,20 +75,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
             "from_type": null,
             "from_id": null,
             "text": "서동욱님이 배다슬님을 팔로우하기 시작했습니다."
-        },
-        {
-            "notice_id": 7,
-            "opponent_ID": 85,
-            "date": "0000-00-00 00:00:00",
-            "username": "이지용",
-            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
-        },
-        {
-            "notice_id": 8,
-            "opponent_ID": 86,
-            "date": "0000-00-00 00:00:00",
-            "username": "이채은",
-            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg"
         },
         {
             "notice_id": 11,
