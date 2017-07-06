@@ -187,3 +187,42 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
+## 클로젯 추가(키카드 생성)
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /add | 추가하기 버튼 누르면 키카드 생성(이름 중복 불가)
+
+
+### 요청 헤더
+~~~
+Content-Type : application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"keycard_name" : "만들고싶은 키카드 이름",
+	"keycard_image" : "커버 이미지 파일, form-data형식"
+}
+```
+### 응답 바디
+#### 키카드 생성 성공
+```json
+{
+    "message": "new keycard create success"
+}
+```
+#### 이름이 중복될 경우 키카드 생성 실패
+```json
+{
+    "message": "keycard name already exists"
+}
+```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
