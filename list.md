@@ -16,106 +16,122 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 카테고리 & 키카드 리스트 조회 성공
 ```json
 {
-    "category_result": [
-        {
-            "category_id": 5,
-            "category_name": "사진",
-            "category_like": 123123,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/사진.png"
-        },
-        {
-            "category_id": 2,
-            "category_name": "에세이",
-            "category_like": 1000,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/에세이.png"
-        },
-        {
-            "category_id": 4,
-            "category_name": "일러스트",
-            "category_like": 300,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/일러스트.png"
-        },
-        {
-            "category_id": 3,
-            "category_name": "매거진",
-            "category_like": 200,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/매거진.png"
-        },
-        {
-            "category_id": 6,
-            "category_name": "디자인",
-            "category_like": 123,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/디자인.png"
-        },
-        {
-            "category_id": 1,
-            "category_name": "소설",
-            "category_like": 100,
-            "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/소설.png"
-        }
-    ],
-    "keycard_result": [
-        {
-            "keycard_id": 1,
-            "keycard_name": "판타지",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/판타지.png"
-        },
-        {
-            "keycard_id": 2,
-            "keycard_name": "SF",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/SF.png"
-        },
-        {
-            "keycard_id": 3,
-            "keycard_name": "로맨스",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/로맨스.png"
-        },
-        {
-            "keycard_id": 4,
-            "keycard_name": "추리",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/추리.png"
-        },
-        {
-            "keycard_id": 5,
-            "keycard_name": "역사",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/역사.png"
-        },
-        {
-            "keycard_id": 6,
-            "keycard_name": "일상",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/일상.png"
-        },
-        {
-            "keycard_id": 7,
-            "keycard_name": "사랑",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/사랑.png"
-        },
-        {
-            "keycard_id": 8,
-            "keycard_name": "꿈",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/꿈.png"
-        },
-        {
-            "keycard_id": 9,
-            "keycard_name": "이슈",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/이슈.png"
-        },
-        {
-            "keycard_id": 10,
-            "keycard_name": "데일리",
-            "like_counts": 0,
-            "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/데일리.png"
-        }
-    ]
+  "category_result": [
+    {
+      "category_id": 5,
+      "category_name": "사진",
+      "category_like": 123123,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/사진.png",
+      "category_color": "37F900"
+    },
+    {
+      "category_id": 2,
+      "category_name": "에세이",
+      "category_like": 1000,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/에세이.png",
+      "category_color": "78F5FF"
+    },
+    {
+      "category_id": 4,
+      "category_name": "일러스트",
+      "category_like": 300,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/일러스트.png",
+      "category_color": "C52FEA"
+    },
+    {
+      "category_id": 3,
+      "category_name": "매거진",
+      "category_like": 200,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/매거진.png",
+      "category_color": "FF9700"
+    },
+    {
+      "category_id": 6,
+      "category_name": "디자인",
+      "category_like": 123,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/디자인.png",
+      "category_color": "912323"
+    },
+    {
+      "category_id": 1,
+      "category_name": "소설",
+      "category_like": 100,
+      "category_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/소설.png",
+      "category_color": "FFF239"
+    }
+  ],
+  "keycard_result": [
+    {
+      "keycard_id": 1,
+      "keycard_name": "판타지",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/판타지.png",
+      "keycard_color": "00886C"
+    },
+    {
+      "keycard_id": 2,
+      "keycard_name": "SF",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/SF.png",
+      "keycard_color": "143060"
+    },
+    {
+      "keycard_id": 3,
+      "keycard_name": "로맨스",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/로맨스.png",
+      "keycard_color": "F93DB6"
+    },
+    {
+      "keycard_id": 4,
+      "keycard_name": "추리",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/추리.png",
+      "keycard_color": "773769"
+    },
+    {
+      "keycard_id": 5,
+      "keycard_name": "역사",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/역사.png",
+      "keycard_color": "4F4120"
+    },
+    {
+      "keycard_id": 6,
+      "keycard_name": "일상",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/일상.png",
+      "keycard_color": "87FF76"
+    },
+    {
+      "keycard_id": 7,
+      "keycard_name": "사랑",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/사랑.png",
+      "keycard_color": "78F5FF"
+    },
+    {
+      "keycard_id": 8,
+      "keycard_name": "꿈",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/꿈.png",
+      "keycard_color": "5A4D6D"
+    },
+    {
+      "keycard_id": 9,
+      "keycard_name": "이슈",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/이슈.png",
+      "keycard_color": "BCE08D"
+    },
+    {
+      "keycard_id": 10,
+      "keycard_name": "데일리",
+      "like_counts": 0,
+      "keycard_image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/데일리.png",
+      "keycard_color": "EAD960"
+    }
+  ]
 }
 ```
 #### 토큰 검증 실패
