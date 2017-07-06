@@ -72,7 +72,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /delete | 세부 컬렉션에 포스트 추가
+POST | /add | 세부 컬렉션에 포스트 추가
 
 ### 요청 헤더
 ~~~
