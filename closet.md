@@ -118,17 +118,19 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 {
 	"result": [
 	{
-	      	"category_id": 6,
-	      	"category_name": "디자인",
-	      	"category_like": 123,
-	      	"category_image": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg"
-	},
-	{
-	      	"keycard_id": 1,
-	      	"keycard_name": "판타지",
-	      	"like_counts": 0,
-	      	"keycard_image": null
-	}
+             "type": "category",
+             "card_id": 6,
+             "card_name": "디자인",
+             "card_like": 123,
+             "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/디자인.png"
+        },
+       {
+             "type": "keycard",
+             "card_id": 1,
+             "card_name": "판타지",
+             "card_like": 0,
+             "image": "https://s3.ap-northeast-2.amazonaws.com/ektmf1993/판타지.png"
+       },
     ]
 }
 ```
