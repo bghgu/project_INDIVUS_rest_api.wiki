@@ -52,7 +52,17 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ### 요청 바디
 ```json
 {
-	작업중
+    "profile_photo": "프로필 이미지.jpg",
+    "name": "배다슬",
+    "jobs": "개발자",
+    "birth": "93.03.09",
+    "tel": "010-9946-9303",
+    "active_Area": "서울",
+    "condition_message": "나는 개발자다",
+    "awards": "성공회대학교 IT경진대회 은상",
+    "gender": 0"(남자)",
+    "email": "bghgu@naver.com",
+    "background_Image": "프로필 이미지.jpg"
 }
 ```
 ### 응답 바디
@@ -62,6 +72,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     "message": "modified success"
 }
  ```
+#### 프로필 수정 실패
+ ```json
+ {
+     "message": "modified failed"
+ }
+  ```
 #### 토큰 검증 실패
 ```json
 {
