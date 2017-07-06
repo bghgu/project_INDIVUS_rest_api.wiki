@@ -100,7 +100,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```
 ---
 
-## 클로젯 추가(카테고리, 키카드 전체 보여주는 )
+## 클로젯 추가(카테고리, 키카드 전체 보여주는 창)
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
