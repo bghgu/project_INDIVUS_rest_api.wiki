@@ -50,6 +50,7 @@ Content-Type: application/json
 Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
 ~~~
 ### 요청 바디
+#### 요청되지 않은 항목의 값은 기존의 항목의 값 그대로 유지
 ```json
 {
     "profile_photo": "프로필 이미지.jpg",
