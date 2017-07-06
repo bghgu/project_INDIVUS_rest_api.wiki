@@ -1,4 +1,4 @@
-Welcome to the INDIVUS_REST_API wiki!
+INDIVUS_REST_API wiki!
 
 API명세서
 
