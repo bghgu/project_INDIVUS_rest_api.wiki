@@ -68,6 +68,44 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
+## 세부 컬렉션에 포스트 추가
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /delete | 세부 컬렉션에 포스트 추가
+
+### 요청 헤더
+~~~
+Content-Type : application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"collection_id" : 1,
+	"post_id" : 78
+}
+```
+### 응답 바디
+#### 세부 컬렉션에 포스트 추가 성공
+```json
+{
+    "message": "collection detail add success"
+}
+```
+#### 세부 컬렉션에 포스트 추가 실패
+```json
+{
+    "message": "collection detail add failed"
+}
+```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
 
 ## 세부 컬렉션 삭제
 
