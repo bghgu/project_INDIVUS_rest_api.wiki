@@ -127,6 +127,21 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     "series_name" : "디지몬 어드벤처"
 }
 ```
+### 요청 바디
+```json
+{
+    "post_id" : "78",
+    "content_type" : "0",
+}
+```
+### 요청 바디
+```json
+{
+    "post_id" : "78",
+    "content_type" : "1",
+    "series_name" : "디지몬 어드벤처"
+}
+```
 ### 응답 바디
 #### post_id 추가 성공
 ```json
