@@ -30,12 +30,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 	"comment_detail_id" : 15
 }
 ```
-#### 크리에이터 좋아요
-```json
-{
-	"creator_id" : 76
-}
-```
 ### 응답 바디
 #### 좋아요 성공
 ```json
@@ -85,12 +79,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 ```json
 {
 	"comment_detail_id" : 15
-}
-```
-#### 크리에이터 좋아요 취소
-```json
-{
-	"creator_id" : 76
 }
 ```
 ### 응답 바디
