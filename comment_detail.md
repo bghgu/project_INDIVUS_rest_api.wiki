@@ -21,19 +21,44 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 #### 해당하는 포스트의 댓글들
 ```json
 {
-	"result": [
-    	{
-      		"comment_detail_id": 13,
-      		"comment_id": 9,
-      		"ID": 78,
-      		"contents": "asdfaadsfa",
-      		"comment_date": "0000-00-00 00:00:00",
-      		"like_counts": 0,
-      		"jobs": "개발자",
-      		"profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1495374643112.jpg",
-      		"username": "ds"
-    	}
-  ]
+    "result": [
+        {
+            "comment_detail_id": 13,
+            "comment_id": 9,
+            "ID": 78,
+            "contents": "test",
+            "comment_date": "0000-00-00 00:00:00",
+            "like_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "username": "배다슬",
+            "is_like_clicked": 1
+        },
+        {
+            "comment_detail_id": 15,
+            "comment_id": 9,
+            "ID": 78,
+            "contents": "test",
+            "comment_date": "0000-00-00 00:00:00",
+            "like_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "username": "배다슬",
+            "is_like_clicked": 0
+        },
+        {
+            "comment_detail_id": 16,
+            "comment_id": 9,
+            "ID": 78,
+            "contents": "test",
+            "comment_date": "0000-00-00 00:00:00",
+            "like_counts": 0,
+            "jobs": "개발자",
+            "profile_photo": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498998990983.jpg",
+            "username": "배다슬",
+            "is_like_clicked": 0
+        }
+    ]
 }
 ```
 #### 존재하지 않는 댓글
