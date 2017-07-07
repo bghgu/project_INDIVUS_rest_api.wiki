@@ -233,3 +233,75 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ---
+## 다음 시리즈 보기
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /next-post | 현재 컨텐츠의 다음 시리즈 보기
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"post_id" : 132,
+}
+```
+### 응답 바디
+##### 다음 시리즈의 포스트 id
+```json
+{
+    "post_id": 133
+}
+ ```
+##### 다음 시리즈가 존재하지 않을 때
+```json
+{
+    "message": "next series does not exist"
+}
+ ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
+## 이전 시리즈 보기
+
+메소드 | 경로 | 짧은 설명
+--- | --- | ---
+POST | /view-series | 현재 컨텐츠의 이전 시리즈 보기
+### 요청 헤더
+~~~
+Content-Type: application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0IjoxNDk4Nzg1NTA3LCJleHAiOjE1MDEzNzc1MDd9.UPaZF1eLlc_6CN6VkJpPMsIT6ktbg30CpuYhTQSG80M
+~~~
+### 요청 바디
+```json
+{
+	"post_id" : 132,
+}
+```
+### 응답 바디
+##### 이전 시리즈의 포스트 id
+```json
+{
+    "post_id": 131
+}
+ ```
+##### 이전 시리즈가 존재하지 않을 때
+```json
+{
+    "message": "past series does not exist"
+}
+ ```
+#### 토큰 검증 실패
+```json
+{
+    "message": "access denied"
+}
+```
+---
