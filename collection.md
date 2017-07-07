@@ -19,6 +19,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
     "result": [
         {
             "collection_id": 1,
+            "collection_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1499002297177.jpg",
             "collection_name": "디지몬 어드벤처",
             "collection_date": "2017-07-02T05:45:44.000Z",
             "ID": 78,
@@ -26,6 +27,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
         },
         {
             "collection_id": 18,
+            "collection_cover": "https://ektmf1993.s3.ap-northeast-2.amazonaws.com/1498898403726.jpg",
             "collection_name": "콜렉션생성테스투",
             "collection_date": "2017-07-02T18:28:11.000Z",
             "ID": 78,
