@@ -18,7 +18,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2NywiaWF0Ijo
 }
 ```
 ### 응답 바디
-#### 해당하는 포스트의 댓글들
+#### 해당하는 댓글의 대댓글들
 ```json
 {
     "result": [
